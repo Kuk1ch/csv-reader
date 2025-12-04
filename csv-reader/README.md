@@ -18,4 +18,4 @@ mvn clean compile
 mvn test
 
 # Запустите приложение
-mvn exec:java
+mvn exec::java
