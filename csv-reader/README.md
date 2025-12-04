@@ -10,12 +10,11 @@
 - Maven 3.6 или выше
 
 ## Сборка и запуск
+```bash
 
-# Соберите проект
-mvn clean compile
+mvn clean compile # Соберите проект
 
-# Запустите тесты
-mvn test
+mvn test # Запустите тесты
 
-# Запустите приложение
-mvn exec::java
+mvn exec::java # Запустите приложение
+
